@@ -72,6 +72,28 @@ slide2 = Slide(
 story.add_slide(slide2)
 ```
 
+Before you play the story, many parameters can be changed.
+
+You can enable or disable chart features. See [ipyvizzu tutorial - Axes, title, tooltip](https://ipyvizzu.vizzuhq.com/tutorial/01_03_axes_title_tooltip.html) for more details on chart features.
+
+```python
+story.set_feature("tooltip", True)
+```
+
+You can add events. See [ipyvizzu tutorial - Events](https://ipyvizzu.vizzuhq.com/tutorial/01_17_events.html) for more details on events.
+
+```python
+handler = "alert(JSON.stringify(event.data))"
+
+story.add_event("click", handler)
+```
+
+You can set the width and height of the chart.
+
+```python
+story.set_size(width="800px", height="480px")
+```
+
 Then play the Story.
 
 ```python
