@@ -75,3 +75,5 @@ Then play the Story.
 ```python
 story.play()
 ```
+
+For live examples check out our example [gallery](https://github.com/vizzuhq/ipyvizzu-story/wiki/Examples)!
