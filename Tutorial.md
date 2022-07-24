@@ -101,3 +101,11 @@ story.play()
 ```
 
 For live examples check out our example [gallery](https://github.com/vizzuhq/ipyvizzu-story/wiki/Examples)!
+
+# Export
+
+You can export your story to html file, just place the following code after your story.
+
+```python
+story.export_to_html(filename="mystory.html")
+```
