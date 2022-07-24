@@ -27,6 +27,8 @@ pip install ipyvizzu-story[streamlit]
 
 # Usage
 
+**Note:** ipyvizzu-story uses vizzu and vizzu-story javascript packages and loads them from jsDelivr CDN. If you get a vizzu or vizzu-story releated error in your browser console, please clean your browser cache, because an older version of these could be stored in your browser.
+
 From `ipyvizzu` import Data, Config and Style and from `ipyvizzu-story` import Story, Slide and Step:
 
 ```python
