@@ -1,1 +1,0 @@
-[vizzuhq.github.io/ipyvizzu-story](https://vizzuhq.github.io/ipyvizzu-story)
